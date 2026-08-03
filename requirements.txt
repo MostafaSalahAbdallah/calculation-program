@@ -1,0 +1,7 @@
+python-telegram-bot==22.3
+xlrd>=1.2.0,<2.0
+openpyxl
+reportlab
+arabic-reshaper
+python-bidi
+Pillow

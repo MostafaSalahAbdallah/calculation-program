@@ -1,0 +1,2 @@
+TOKEN = "8869133349:AAFtGR5dAt4Ffw1myC3osBHsUdOzwz9mdME"
+TARGET_FACULTY = "كلية التربية"
